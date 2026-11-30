@@ -1,0 +1,13 @@
+target_id,jenis,tekstur,sumber_gambar,lebar_cm,tinggi_cm,marker_size_cm
+T01,dokumen A4,rendah,imageTextN.png,29.7,21.0,5.0
+T02,halaman koran,sedang,sudoku.png,28.0,28.0,5.0
+T03,kotak produk,tinggi,box.png,32.0,22.0,5.0
+T04,poster A3,rendah,HappyFish.jpg,42.0,29.7,5.0
+T05,poster A2,tinggi,starry_night.jpg,59.4,42.0,10.0
+T06,bingkai foto,tinggi,baboon.jpg,50.0,50.0,10.0
+T07,papan menu,sedang,fruits.jpg,60.0,45.0,10.0
+T08,whiteboard,rendah,pic1.png,120.0,90.0,10.0
+T09,print mural,tinggi,leuvenA.jpg,100.0,75.0,10.0
+T10,banner,sedang,building.jpg,150.0,100.0,15.0
+T11,dinding grafiti,tinggi,graf1.png,300.0,240.0,15.0
+T12,dinding bata,berulang,brick.png,200.0,150.0,15.0
